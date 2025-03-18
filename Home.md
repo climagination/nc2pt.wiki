@@ -11,7 +11,7 @@ We use GitHub issues to track all bugs and feature requests; feel free to open a
 ### Opening an issue
 Ideally any change to the code should have a linked issue. This includes new features, code optimization or refactor, bugs, etc. 
 You should usually open an issue in the following situations:
-* Report an error you can’t solve yourself
+* Report an error 
 * Discuss a high-level topic or idea (for example, community, vision or policies)
 * Propose a new feature or other project idea
 
@@ -53,18 +53,21 @@ For more details, refer to: [Clean Code for Python Users](https://testdriven.io/
 The preferred way to contribute to the project is to fork the [main repository](https://github.com/scikit-learn/scikit-learn/) on GitHub, then submit a “pull request” (PR).
 
 If the project is on GitHub, here’s how to submit a pull request:
-* [Fork the repository](https://guides.github.com/activities/forking/) and clone it locally. Connect your local to the original “upstream” repository by adding it as a remote. Pull in changes from “upstream” often so that you stay up to date so that when you submit your pull request, merge conflicts will be less likely. (See more detailed instructions [here](https://help.github.com/articles/syncing-a-fork/).)
 * [Create a branch](https://guides.github.com/introduction/flow/) for your edits.
 * Reference any relevant issues or supporting documentation in your PR (for example, “Closes #37.”)
 * Include screenshots of the before and after if your changes include differences in plots for example. Drag and drop the images into the body of your pull request.
 * Test your changes! Run your changes against any existing tests if they exist and create new ones when needed. It’s important to make sure your changes don’t break the existing project.
 * Contribute in the style of the project to the best of your abilities. This may mean using indents, semi-colons or comments differently than you would in your own repository, but makes it easier for the maintainer to merge, others to understand and maintain in the future.
 
+**ATTENTION**: [Forking the repository](https://guides.github.com/activities/forking/) and cloning it locally are regular procedures on github. Because the number of contributors right now is fairly small and also to avoid extra bureaucracy, this step is not being used. Therefore, contributors should be careful when merging branches to the main repo. 
+
+
 ## Suggested Workflow for Contributing
 To ensure smooth collaboration and avoid common Git conflicts, follow this process:
 
 ### 1. Create an Issue
 - If you find a bug, want to add a feature, or improve the code, create an issue first. 
+- All issues and pull requests on the issue tracker should have (at least) one tag. For instance, **Bug** (something is happening that clearly shouldn’t happen, wrong results as well as unexpected errors), **enhancement** (improving performance, usability, consistency), **new feature** (feature requests and pull requests implementing a new feature).
 - Refer to: [Creating an Issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue)
 
 ### 2. Sync Local Branch with Master
